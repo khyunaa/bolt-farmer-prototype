@@ -1,0 +1,45 @@
+.barn-canvas { position: relative; width: 390px; }
+.abs { position: absolute; }
+.barn-title { position: absolute; left: 105px; top: 83px; width: 180px; text-align: center; font-size: 16px; font-weight: var(--w-strong); line-height: 19px; }
+.barn-col { position: absolute; width: 163px; height: 526px; border-radius: 20px; background: rgba(255,255,255,.75); }
+.barn .seat-e { background: var(--color-bg-subtle); }
+.pen { position: absolute; left: 6px; width: 151px; height: 80px; border-radius: 12px; background: rgba(255,255,255,.92); }
+.pen-label { position: absolute; left: 8px; font-size: 11px; font-weight: var(--w-default); color: var(--color-text-tertiary); line-height: 16px; }
+.seat { position: absolute; width: 34.75px; height: 36px; border-radius: 4px; display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: var(--w-strong); color: #fff; line-height: 1.3; letter-spacing: -0.01em; }
+button.seat { cursor: pointer; transition: transform 120ms; }
+button.seat:active { transform: scale(0.94); }
+.barn-arrow { position: absolute; left: 183px; width: 24px; height: 24px; opacity: .14; }
+.alert-row { position: absolute; left: 0; top: 745px; width: 390px; padding: 0 16px; display: flex; align-items: center; gap: 12px; height: 25px; }
+.alert-row > span { font-size: 13px; font-weight: var(--w-strong); color: var(--color-text-secondary); margin-right: 4px; }
+.alert-row button { display: flex; align-items: center; gap: 6px; }
+.alert-row b { font-size: 15px; font-weight: var(--w-strong); line-height: 1.45; }
+.dong-note { position: absolute; left: 16px; right: 16px; top: 176px; font-size: 11px; color: var(--color-text-tertiary); text-align: center; }
+
+.veil { position: absolute; inset: 0; background: rgba(246,245,249,.66); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); z-index: 3; animation: enterFade 200ms both; }
+.raised { z-index: 4; }
+.seat.raised { box-shadow: var(--fx-glow-orange), 0 6px 16px -4px rgba(255,106,31,.5); }
+.pen-label.raised { color: var(--color-text-primary); }
+
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 324px; z-index: 10; border-radius: 24px 24px 0 0; padding: 10px 16px 16px;
+  background: rgba(246,245,249,.86); display: flex; flex-direction: column; gap: 30px; border-bottom: 0; }
+.sheet .handle { display: block; width: 40px; height: 4px; border-radius: 2px; background: rgba(0,0,0,.08); margin: 0 auto -18px; }
+.sheet-cow { display: flex; align-items: center; gap: 12px; }
+.sheet-photo { width: 68px; height: 68px; border-radius: 10px; object-fit: cover; }
+.sheet-info { display: flex; flex-direction: column; gap: 4px; }
+.sheet-l1 { display: flex; align-items: center; gap: 6px; }
+.sheet-l1 b { font-size: 15px; font-weight: var(--w-strong); line-height: 1.45; }
+.sex { width: 18px; height: 18px; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: var(--w-strong); color: #fff;
+  background: linear-gradient(90deg, #ff9a5c 0%, #ff5f1a 50%, #ff9a5c 100%); }
+.sheet-trace { font-size: 13px; font-weight: var(--w-default); line-height: 1.5; }
+.sheet-meta { display: flex; gap: 10px; font-size: 11px; font-weight: var(--w-default); line-height: 1.45; }
+.sheet-meta .dim { color: var(--color-text-body); opacity: .7; }
+.sheet-status { display: flex; flex-direction: column; gap: 12px; }
+.ss-head { display: flex; align-items: center; gap: 6px; }
+.ss-head b { flex: 1; font-size: 13px; font-weight: var(--w-strong); line-height: 1.3; }
+.ss-head span { font-size: 11px; font-weight: var(--w-default); }
+.ss-tiles { display: flex; gap: 8px; }
+.ss-tile { flex: 1; min-width: 0; height: 92px; border-radius: 10px; background: #fff; padding: 11px 14px; display: flex; flex-direction: column; gap: 2px; }
+.ss-name { display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: var(--w-default); color: var(--color-text-body); line-height: 1.5; }
+.ss-tile b { font-size: 19px; font-weight: var(--w-strong); line-height: 1.36; }
+.ss-tile span { font-size: 13px; font-weight: var(--w-default); color: var(--color-text-body); opacity: .7; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

@@ -1,0 +1,45 @@
+/*
+ * 디자인 토큰 — 피그마 「농장주 앱 _ 레퍼런스 스타일」(415:2351) 변수에서 옮김.
+ * 피그마에서 색 · 글자 · 그림자 값을 바꾸면 이 파일만 고치면 앱 전체에 반영됩니다.
+ */
+:root {
+  /* 색 (피그마 변수 이름 그대로) */
+  --color-primary: #ff6a1f;
+  --color-primary-soft: #ffede4;
+  --color-text-primary: #16171a;
+  --color-text-body: #3b3a3d;
+  --color-text-secondary: #5e636c;
+  --color-text-tertiary: #9a9fa7;
+  --color-divider: #eef0f2;
+  --color-border: #e6e8ea;
+  --color-bg-subtle: #f2f2f7;
+  --color-danger: #f0453a;
+  --color-danger-soft: #fde6e4;
+  --color-navy: #2c2d38;
+  --color-seat-empty: #e8e8ee;
+
+  /* 바탕 (v4 12/8 쿨그레이 + 옅은 빛 하나) */
+  --bg-base: #eff1f4;
+  --glow-warm: 255, 214, 180;
+  --glow-cream: 255, 230, 210;
+
+  /* 글꼴 */
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --w-default: 500; /* font/weight/default = Medium */
+  --w-strong: 600;  /* font/weight/strong = SemiBold */
+
+  /* 효과 스타일 */
+  --fx-glass-card: inset 0 0 14px 0 rgba(255, 255, 255, 0.6), 0 8px 24px -6px rgba(27, 34, 48, 0.07), 0 1px 3px 0 rgba(27, 34, 48, 0.05);
+  --fx-glass-pill: inset 0 0 8px 0 rgba(255, 255, 255, 0.55), 0 3px 10px -2px rgba(27, 34, 48, 0.07);
+  --fx-glow-orange: 0 4px 12px -6px rgba(255, 106, 31, 0.3);
+
+  /* 버튼 그라데이션 (DS/버튼 W2-1 기준) */
+  --grad-primary: linear-gradient(90deg, #ffb08a 0%, #ff7937 21%, #ff5d0e 47%, #ff7430 100%);
+  --grad-call: linear-gradient(90deg, #50506b 0%, #3b3b4f 29%, #2e2e42 47%, #36364d 100%);
+  --grad-urgent: linear-gradient(90deg, #ff8183 0%, #fb2d31 29%, #f82c30 47%, #fe2529 100%);
+  --grad-nav: linear-gradient(90deg, #ffb163 0%, #ff5900 53%, #ff6c00 100%);
+  --grad-seat: linear-gradient(180deg, #bec2ca 0%, #949aa2 100%);
+  --grad-seat-alert: linear-gradient(180deg, #ffb08a 0%, #ff7937 45%, #ff5d0e 100%);
+  --grad-track: linear-gradient(180deg, #f3f0f2 0%, #e6e3ea 100%);
+  --grad-fill: linear-gradient(90deg, #ffd9c2 0%, #ff8a4f 50%, #ff5d0e 100%);
+}
